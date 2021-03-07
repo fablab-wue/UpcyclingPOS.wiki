@@ -1,0 +1,3 @@
+Welcome to the UpcyclingPOS wiki!
+
+more is coming soon...
