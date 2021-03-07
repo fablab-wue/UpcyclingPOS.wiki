@@ -1,7 +1,5 @@
 Welcome to the UpcyclingPOS wiki!
 
-more is coming soon...
-
 This project describes the use of legacy __Vacuum-Fluorescent-Displays__ (VFD) and __receipt printers__ for new artwork (e.g. steampunk) and stylish computer/server add-ons.
 
 In the wiki-pages you find the technical description to __connect__ and __power__ the devices as well as the needed __escape-sequences__ to control them.
@@ -11,11 +9,12 @@ You also find here example __source code__ for __PC__ and __Raspberry Pi__ to co
 ### Common for VFDs
 
 * Most displays have 2 lines with 20 characters each (__20x2__). There are also displays with 4 lines but they are very rare.
+* Typical character heights are 5mm, 9mm and 12mm.
 * Most displays are powered by a single __12 volt__ power supply. Some accept up to 24 volt. Some are build only for 5 volt.
 * Most displays use a serial port with __RS232__ (V24) level signals for communication.
-* Many use communication settings __9600 baud 8N1__. Also 19200 and 38400 baud is used. This can often set up by DIP-switch or jumpers.
-* Most displays accept directly __ASCII/ANSI__ code to show a character. A typical code pages are __[437](https://en.wikipedia.org/wiki/Code_page_437)__ and __[858](https://en.wikipedia.org/wiki/Code_page_858)__. Many can select other code page with DIP-switches
-* Many displays use escape sequences according to EPSON __ESC/POS__. There are about 10 other 'standards' available. In some displays the emulation can be set by DIP-switches.
+* Many use communication settings __9600 baud 8N1__. Also 19200 and 38400 baud are used. This can often set up by DIP-switch or jumpers.
+* Most displays accept directly __ASCII/ANSI__ code to show a character. Typical code pages are __[437](https://en.wikipedia.org/wiki/Code_page_437)__ and __[858](https://en.wikipedia.org/wiki/Code_page_858)__. Many can select other code pages (language support) with DIP-switches
+* Many displays use escape sequences according to EPSON __ESC/POS__ to clear display, set cursor, set line wrap and scrolling. There are about 10 other 'standards' available with different escape sequences. In some displays the emulation can be set by DIP-switches.
 * 
 
 ### Common for receipt printers
@@ -32,5 +31,30 @@ You also find here example __source code__ for __PC__ and __Raspberry Pi__ to co
 * __HP__-displays use 5 volt
 * Some displays are availible with a __USB__-connector. Most of them needs a proprietary driver for legacy Windows versions. Some use internally a FTDI-chip (USB to serial converter) which can be used in Windows 10 and Linux (Raspberry Pi). Some use an older Prolific-chip (PL2303) which is not longer supported by Windows 10.
 
+# VFDs
+
+### Technical details
+
+* [Fujitsu KD02906-1503](VFD_F_KD02906)
+* [EPSON DM-D110](VFD_E_D110)
+* [4POS CDV-60 EyeDISPLAY](VFD_4_CDV60)
+* [HP RP7 7800](VFD_H_RP7)
+* [Siemens Nixdorf BA63](VFD_N_BA63)
+* [Jarltech/Glancetron 8034](VFD_J_8034)
+* [Bixolon BCD1100](VFD_B_BCD1100)
+* [??? CD6420/ST12](VFD_x_CD6420)
+* [??? CDY220/ST24](VFD_x_CDY220)
+
+> Note: no guarantee
+
+# Receipt printers
+
+### Technical details
+
+* [EPSON TM-T88](P_E_T88)
+* [EPSON TM-T200](P_E_T200)
+* [EPSON TM-U210, TM-U220](P_E_U2x0)
+
+> Note: no guarantee
 
 at work...
