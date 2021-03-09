@@ -21,3 +21,14 @@
 |4|RXD|3
 |5|TXD|2
 |6|12V|+12V
+
+### Jumper
+
+|No.|open|set|
+|-|-|-|
+|1||
+|2||
+|3|Parity|No parity
+|4||
+|5||Self test
+
