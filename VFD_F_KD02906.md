@@ -1,4 +1,4 @@
-# Fujitsu KD02906-1503
+# Fujitsu KD02906-1503 / Futaba M202LD12A
 
 ### Features
 
@@ -25,7 +25,7 @@
 |8|CTS|
 |9|GND|5
 
-### Connector JPC 8p - USB
+### Connector JPC 8p - powered USB
 
 |Pin|Signal|Comment|
 |- |- |- |
@@ -40,3 +40,4 @@
 
 ### Links
 
+https://github.com/ggajoch/vf60-vfd-display

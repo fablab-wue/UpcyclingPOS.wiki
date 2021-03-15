@@ -1,10 +1,12 @@
-Welcome to the UpcyclingPOS wiki!
+Welcome to the __Upcycling POS__ wiki!
 
 This project describes the use of legacy __Vacuum-Fluorescent-Displays__ (VFD) and __receipt printers__ for new artwork (e.g. steampunk) and stylish computer/server add-ons.
 
 In the wiki-pages you find the technical description to __connect__ and __power__ the devices as well as the needed __escape-sequences__ to control them.
 
 You also find here example __source code__ for __PC__ and __Raspberry Pi__ to communicate with this devices.
+
+> Note: no guarantee
 
 ### Common for VFDs
 
@@ -24,7 +26,6 @@ You also find here example __source code__ for __PC__ and __Raspberry Pi__ to co
 ### Exceptions
 
 * IBM-displays use RS485 and a proprietary protocol. (If someone have the specs, let me now)
-* 
 
 ### Specialties
 
@@ -37,19 +38,22 @@ You also find here example __source code__ for __PC__ and __Raspberry Pi__ to co
 
 ### Technical details
 
-* [Fujitsu KD02906-1503](VFD_F_KD02906)
-* [EPSON DM-D110](VFD_E_D110)
-* [4POS CDV-60 EyeDISPLAY](VFD_4_CDV60)
-* [HP AP5000](VFD_H_AP5000)
-* [Siemens Nixdorf BA63](VFD_N_BA63)
-* [Jarltech/Glancetron 8034](VFD_J_8034)
-* [Bixolon BCD1100](VFD_B_BCD1100)
-* [??? CD6420/ST12](VFD_x_CD6420)
-* [??? CDY220/ST24](VFD_x_CDY220)
+|Display|Char. height|Specialities|
+|-|-|-|
+|[Fujitsu KD02906-1503 / Futaba M202LD12A](VFD_F_KD02906)|12mm|no ESC/POS|
+|[EPSON DM-D110](VFD_E_D110)|5mm|
+|[4POS CDV-60 EyeDISPLAY](VFD_4_CDV60)|5mm|
+|[HP AP5000](VFD_H_AP5000)|10.5mm|15x16 matrix|
+|[Siemens Nixdorf BA63](VFD_N_BA63)|9mm||
+|[Jarltech/Glancetron 8034](VFD_J_8034)|5mm|
+|[Bixolon BCD1100](VFD_B_BCD1100)|5mm|
+|[PARTNER CD7220](VFD_P_CD7220)|9mm||
+|[??? CD6420](VFD_x_CD6420)|9mm|4 lines|
 
-* [Escape Commands](VFD_ESC)
+### Communication
 
-> Note: no guarantee
+[Escape Commands](VFD_ESC)
+[Schematics](VFD_Schematics)
 
 ### Modifications
 
@@ -65,7 +69,5 @@ You also find here example __source code__ for __PC__ and __Raspberry Pi__ to co
 * [EPSON TM-T88](P_E_T88)
 * [EPSON TM-T200](P_E_T200)
 * [EPSON TM-U210, TM-U220](P_E_U2x0)
-
-> Note: no guarantee
 
 at work...
