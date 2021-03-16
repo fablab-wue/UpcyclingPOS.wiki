@@ -43,12 +43,12 @@ You also find here example __source code__ for __PC__ and __Raspberry Pi__ to co
 |[Fujitsu KD02906-1503 / Futaba M202LD12A](VFD_F_KD02906)|12mm|no ESC/POS|
 |[EPSON DM-D110](VFD_E_D110)|5mm|
 |[4POS CDV-60 EyeDISPLAY](VFD_4_CDV60)|5mm|
-|[HP AP5000](VFD_H_AP5000)|10.5mm|15x16 matrix|
+|[HP AP5000](VFD_H_AP5000)|10.5mm|15x16 dot matrix|
 |[Siemens Nixdorf BA63](VFD_N_BA63)|9mm||
-|[Jarltech/Glancetron 8034](VFD_J_8034)|5mm|
+|[Jarltech / Glancetron 8034](VFD_J_8034)|5mm|
 |[Bixolon BCD1100](VFD_B_BCD1100)|5mm|
 |[PARTNER CD7220](VFD_P_CD7220)|9mm||
-|[??? CD6420](VFD_x_CD6420)|9mm|4 lines|
+|[PARTNER CD6420](VFD_P_CD6420)|9mm|4 lines|
 
 ### Communication
 
