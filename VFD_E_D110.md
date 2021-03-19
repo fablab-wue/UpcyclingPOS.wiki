@@ -1,4 +1,8 @@
-# EPSON DM-D110
+# EPSON DM-D110 / DM-D210
+
+<img src="https://download.epson-biz.com/epson/epson_image.php?name=product/dmd100.jpg" width="640px">
+
+_Source: epson-biz.com_
 
 ### Features
 
@@ -14,12 +18,12 @@
 ### Connector RJ45
 
 |Pin|Color|Signal|PC 9p|Comment|
-|- |- |- |- |- |
+|- | - |- |- |- |
 |1|bk|FG|(5)|Frame Ground
 |2|bn|TXD|2
 |3|rd|RXD|3
 |4|ye|DSR|4
 |5|gn|DTR|6
 |6|bl|GND|5|Signal Ground
-|7|pu|12V|+12V
+|7|pu|12V||+12V
 |8|wt|PGND|(5)|Power Ground

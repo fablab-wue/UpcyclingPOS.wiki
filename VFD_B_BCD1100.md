@@ -13,4 +13,4 @@
 
 ### Connector USB-A
 
-The USB uses a FTDI controller. Can be used with Windows 10. Raspian (Raspberry Pi) supports this ship directly.
+The USB uses a FTDI controller. Can be used with Windows 10. Raspian (Raspberry Pi) supports this chip directly.

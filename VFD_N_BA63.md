@@ -20,15 +20,15 @@
 |3|GND|5
 |4|RXD|3
 |5|TXD|2
-|6|12V|+12V
+|6|12V||+12V
 
 ### Jumper
 
 |No.|open|set|
 |-|-|-|
-|1||
-|2||
+|1, 2|9600 baud|
 |3|Parity|No parity
 |4||
 |5||Self test
 
+default: all open
